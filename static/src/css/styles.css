@@ -1,0 +1,67 @@
+/* @import "@tabler/icons-webfont/dist/tabler-icons.min.css"; */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+    body {
+        @apply m-0 font-sans;
+    }
+}
+
+@layer components {
+    #app {
+        @apply block mx-auto py-4 shadow-md max-w-7xl;
+    }
+}
+
+.prose {
+    @apply max-w-none;
+}
+
+.glass-bg {
+    @apply backdrop-blur-md supports-[backdrop-filter]:bg-white/20 bg-white/10 border-b border-white/40;
+    /* backdrop-blur supports-[backdrop-filter]:bg-white/20 bg-white/10 border-b border-white/40 */
+}
+
+.glass-bg-dark {
+    @apply bg-black/5 backdrop-blur-md border border-white/20 rounded-xl text-white;
+}
+
+
+* {
+    font-family: "Poppins", "Roboto", "sans-serif";
+}
+
+#app {
+    @apply min-h-screen max-w-7xl;
+}
+
+#nav-desktop .nav-link {
+    @apply py-1 hover:border-gray-300 hover:text-slate-900;
+}
+
+#nav-desktop .nav-link.active {
+    @apply bg-white font-bold text-black rounded-full px-4 py-2;
+}
+
+#nav-desktop.bg-dark-mode .nav-link.active {
+    @apply bg-white font-bold text-black rounded-full px-4;
+}
+
+#nav-desktop.bg-white-mode .nav-link.active {
+    @apply bg-green-500 font-bold text-white rounded-full px-4 py-2;
+}
+
+#nav-desktop .nav-link:first-of-type:not(.active) {
+    @apply ms-4;
+}
+
+#nav-desktop .nav-link:last-of-type:not(.active) {
+    @apply me-4;
+}
+
+.container {
+    @apply max-w-7xl mx-auto py-6 md:py-10;
+}
